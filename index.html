@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | [Web Master]</title>
+    <meta name="description" content="Welcome to [Web Master's] portfolio. Explore my projects, skills, and contact information.">
+    <meta name="keywords" content="portfolio, web developer, projects, HTML, CSS, JavaScript, [Web Master]">
+    <meta name="author" content="[Web Master]">
+    <link rel="canonical" href="https://yourdomain.com/">
+    <link rel="stylesheet" href="styles.css">
+    <meta property="og:title" content="My Portfolio | [Web Master]">
+    <meta property="og:description" content="Explore my web development projects and skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:image" content="https://yourdomain.com/preview-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="My Portfolio | [Your Name]">
+    <meta name="twitter:description" content="Explore my web development projects and skills.">
+    <meta name="twitter:image" content="https://yourdomain.com/preview-image.jpg">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>My Portfolio</h1>
+    </header>
+    <main>
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>I will give a brief introduction about myself.<br>
+                I am a passionate web developer with little knowledge in creating dynamic and responsive websites, 
+                I have studied on how to create great and responsive websites through a program for front end development 
+                using Coursera as my learning equipment.</p>
+        </section>
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <article>
+                <header>
+                    <h3>Project Title</h3>
+                </header>
+                <figure>
+                    <img src="c:\Users\User\Pictures\.trashed-1756234167-cd8fb6db86755f4a7a98fd2b5579522d - Copy.png" alt="Screenshot of Project 1" style="max-width:100px;">
+                    <figcaption>Project Title</figcaption>
+                </figure>
+                <p>Short description of the project.</p>
+                <section aria-labelledby="skills-heading">
+                    <h4 id="skills-heading">Skills Used</h4>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </section>
+            </article>
+            <!-- Add more <article> elements for additional projects -->
+        </section>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <form action="#" method="post" aria-describedby="contact-desc">
+                <p id="contact-desc" class="visually-hidden">Use this form to contact me.</p>
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required autocomplete="name" aria-required="true"><br>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required autocomplete="email" aria-required="true"><br>
+                </div>
+                <div>
+                    <label for="message">Message:</label><br><br>
+                    <textarea id="message" name="message" rows="3" required aria-required="true"></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 My Portfolio</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
